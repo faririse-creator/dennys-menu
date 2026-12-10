@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Denny's Menu Guide & Prices</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #FFF8EB;
+      color: #3B1E10;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background-color: #FFC72C;
+      padding: 32px 20px;
+      text-align: center;
+      border-bottom: 5px solid #D9232E;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2rem;
+      color: #D9232E;
+    }
+    header p {
+      margin: 10px 0 0;
+      font-size: 1.05rem;
+    }
+    .container {
+      max-width: 850px;
+      margin: 30px auto;
+      padding: 0 20px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 18px;
+    }
+    .card {
+      background: #FFFFFF;
+      border: 2px solid #FFC72C;
+      border-radius: 10px;
+      padding: 18px;
+    }
+    .card h2 {
+      margin-top: 0;
+      color: #D9232E;
+      font-size: 1.2rem;
+    }
+    .cta {
+      text-align: center;
+      margin: 36px 0;
+    }
+    .cta a {
+      background-color: #D9232E;
+      color: #FFFFFF;
+      text-decoration: none;
+      padding: 14px 28px;
+      border-radius: 8px;
+      font-weight: bold;
+      display: inline-block;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9rem;
+      color: #6B4C3B;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🥞 Denny’s Menu Guide</h1>
+    <p>Breakfast Slams, Burgers, Drinks, Desserts & Seasonal Specials</p>
+  </header>
+
+  <div class="container">
+    <div class="grid">
+      <div class="card">
+        <h2>Breakfast & Slams</h2>
+        <p>Original Grand Slam®, Lumberjack Slam®, buttermilk pancakes, omelettes, and sizzling skillets.</p>
+      </div>
+      <div class="card">
+        <h2>Burgers & Melts</h2>
+        <p>Classic diner burgers, Slamburger™, Super Bird®, and toasted melts served with wavy fries.</p>
+      </div>
+      <div class="card">
+        <h2>Drinks & Desserts</h2>
+        <p>Freshly brewed coffee, seasonal hot chocolate, hand-dipped milkshakes, and warm pies.</p>
+      </div>
+      <div class="card">
+        <h2>Holiday Specials</h2>
+        <p>Festive pancakes, family takeout bundles, and winter favorites for the holiday season.</p>
+      </div>
+    </div>
+
+    <div class="cta">
+      <a href="https://dennys-menu.com" target="_blank" rel="noopener">Explore Full Menu & Prices →</a>
+    </div>
+  </div>
+
+  <footer>
+    <p>Reference Guide • Visit <a href="https://dennys-menu.com">dennys-menu.com</a> for full menu updates.</p>
+  </footer>
+</body>
+</html>
